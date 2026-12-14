@@ -1,4 +1,4 @@
-# Country Data Project
+# Country Data Project(Capstone Project: End-to-End Country Data Pipeline & Analytics System )
 
 This project collects country information, stores it in SQLite, and provides a
 FastAPI service for viewing and managing the data. A Python client can export
