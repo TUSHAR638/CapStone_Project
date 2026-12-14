@@ -74,8 +74,7 @@ records** before scraping; use the command above instead to keep them.
 
 Use Swagger UI to try these endpoints and see their request formats.
 
-## Viewing the database in DBeaver
+## Viewing the database 
 
 Create or open a SQLite connection to the `countries.db` file in this project
-folder, then refresh the connection and open the `countries` table. Make sure
-DBeaver points to the same file as the API.
+folder, then refresh the connection and open the `countries` table. 
